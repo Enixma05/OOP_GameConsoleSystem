@@ -22,9 +22,13 @@ The program models different game consoles with unique behaviors, showcasing how
 ## 🧠 Class Structure
 
 OnlineService (interface)
+
 ↑
+
 GameConsole (abstract)
+
 ↑ ↑ ↑
+
 PS5 SwitchOLED XboxSeriesX
 
 ---
